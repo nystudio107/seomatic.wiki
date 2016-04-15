@@ -2,7 +2,7 @@
 
 A turnkey SEO implementation for Craft CMS that is comprehensive, powerful, and flexible.
 
-![Screenshot](resources/screenshots/seomatic01.png)
+![Screenshot](/resources/screenshots/seomatic01.png)
 
 ## Overview
 
