@@ -2,7 +2,7 @@
 
 A turnkey SEO implementation for Craft CMS that is comprehensive, powerful, and flexible.
 
-![Screenshot](/nystudio107/seomatic/resources/screenshots/seomatic01.png)
+[[https://raw.githubusercontent.com/nystudio107/seomatic/master/resources/screenshots/seomatic01.png]]
 
 ## Overview
 
